@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 操作系统 / 编辑器
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# 本地原始游戏文件（体积大且版权敏感，不入库；需要时自行从游戏目录生成）
+hoi4-haizaoy-localisation/references/localisation_raw/
+
+# 临时 / 导出文件
+*.tmp
+*.bak
+*.log

@@ -1,0 +1,17 @@
+# 阵营目标筛选图标（group字段可用值）
+
+# 写在 faction_goal 的 group = 后面，白嫖原版图标和本地化
+# 本地化键自动带 _FACTION_GOAL_FILTER 后缀
+
+FOCUS_FILTER_POLITICAL = 阵营政治
+FOCUS_FILTER_INTERNAL_AFFAIRS = 内政
+FOCUS_FILTER_RESEARCH = 阵营科研
+FOCUS_FILTER_INDUSTRY = 工业扩张
+FOCUS_FILTER_WAR_SUPPORT = 战争准备
+FOCUS_FILTER_ANNEXATION = 征服
+FOCUS_FILTER_ARMY_XP = 军队扩张
+FOCUS_FILTER_NAVY_XP = 制海权
+FOCUS_FILTER_AIR_XP = 空中霸权
+FOCUS_FILTER_POLITICAL_CHARACTER = 阵营组织
+FOCUS_FILTER_CONSOLIDATION = 整合
+resources_to_market_icon = 资源
