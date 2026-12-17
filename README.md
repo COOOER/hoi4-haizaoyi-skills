@@ -1,3 +1,7 @@
+<p align="right">
+<strong>简体中文</strong> | <a href="README.en.md">English</a> | <a href="README.ja.md">日本語</a> | <a href="README.ko.md">한국어</a>
+</p>
+
 # hoi4-haizaoyi-skills · 海藻怡的 HOI4 模组开发技能合集
 
 > 面向带 `SKILL.md` 技能机制的 AI 编程助手（豆包、Claude Code 等）的《钢铁雄心 4》（Hearts of Iron IV）模组开发技能包，由 **海藻怡** 整理维护。
@@ -43,7 +47,10 @@ cp -r /tmp/haizaoyi-skills/hoi4-haizaoyi-doc ~/.doubao/agent_mode/workspace/.use
 
 ```text
 hoi4-haizaoyi-skills/
-├── README.md                      # 本文件
+├── README.md                      # 本文件（中文，默认）
+├── README.en.md                   # English README
+├── README.ja.md                   # 日本語 README
+├── README.ko.md                   # 한국어 README
 ├── NOTICE.md                      # 第三方来源与版权声明（使用前请阅读）
 ├── LICENSE                        # MIT License（脚本 / 代码）
 ├── LICENSE-CC-BY-SA-4.0.txt       # CC BY-SA 4.0 法律文本（原创数据 / 文档）
